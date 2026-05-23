@@ -1,0 +1,27 @@
+[project]
+name = "tapecodec"
+version = "0.1.0"
+description = "OFDM data-to-audio codec for archiving files to cassette tape"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pyfftw>=0.13",
+    "zstandard>=0.20",
+    "reedsolo>=1.7",
+    "sounddevice>=0.4",
+    "soundfile>=0.12",
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+    "python-multipart>=0.0.9",
+]
+
+[project.scripts]
+tapecodec = "tapecodec.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["tapecodec*"]

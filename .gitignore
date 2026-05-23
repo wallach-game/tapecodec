@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+
+# venv / build artifacts
+.venv/
+venv/
+build/
+dist/
+.eggs/
+
+# editor / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+# tapecodec scratch
+*.wav
+!tests/fixtures/*.wav
+encoded/
+captures/
